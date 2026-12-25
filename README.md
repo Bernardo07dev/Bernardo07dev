@@ -20,19 +20,15 @@
 ### 💻 Languages
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,typescript,javascript,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,typescript,javascript" />
 </div>
 
-### 🎨 Frontend
+### ⚙️ Frameworks & Libraries
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma" />
-</div>
-
-### ⚙️ Backend & Databases
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=django,postgres,supabase,prisma" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,django,spring,tailwind,pytorch" />
+  <br><br>
+  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry" />
 </div>
 
 ### 🤖 Artificial Intelligence & Automation
@@ -41,7 +37,12 @@
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</div>
+
+### 🗄️ Databases
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma" />
 </div>
 
 ### ☁️ Cloud & Infrastructure
@@ -49,13 +50,12 @@
 <div align="left">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry" />
 </div>
 
 ### 🛠️ Development Tools
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,docker,figma" />
 </div>
 
 ---
